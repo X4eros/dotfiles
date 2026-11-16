@@ -39,7 +39,7 @@ local P = {
   on_error_container        = '#ffdad6',
   -- Terminal palette: used where a semantic hue matters (warn = yellow,
   -- added = green) and for :terminal buffers.
-  yellow                    = '#c8c2e6',
+  yellow                    = '#d6bee0',
   green                     = '#c7bfff',
 }
 
@@ -216,18 +216,18 @@ vim.g.colors_name = 'noctalia'
 vim.g.terminal_color_0  = '#474550'
 vim.g.terminal_color_1  = '#ffb4ab'
 vim.g.terminal_color_2  = '#c7bfff'
-vim.g.terminal_color_3  = '#c8c2e6'
+vim.g.terminal_color_3  = '#d6bee0'
 vim.g.terminal_color_4  = '#ffade2'
-vim.g.terminal_color_5  = '#c7bfff'
-vim.g.terminal_color_6  = '#c8c2e6'
-vim.g.terminal_color_7  = '#e5e1e8'
+vim.g.terminal_color_5  = '#aec6ff'
+vim.g.terminal_color_6  = '#afc9e2'
+vim.g.terminal_color_7  = '#c9c4d2'
 vim.g.terminal_color_8  = '#928f9c'
-vim.g.terminal_color_9  = '#ffb4ab'
-vim.g.terminal_color_10 = '#c7bfff'
-vim.g.terminal_color_11 = '#c8c2e6'
-vim.g.terminal_color_12 = '#ffade2'
-vim.g.terminal_color_13 = '#c7bfff'
-vim.g.terminal_color_14 = '#c8c2e6'
+vim.g.terminal_color_9  = '#ffcbc5'
+vim.g.terminal_color_10 = '#d9d2ff'
+vim.g.terminal_color_11 = '#ffc6ec'
+vim.g.terminal_color_12 = '#fbd191'
+vim.g.terminal_color_13 = '#b9dbf9'
+vim.g.terminal_color_14 = '#a3e2e1'
 vim.g.terminal_color_15 = '#e5e1e8'
 
 ---------------------------------------------------------------------------
@@ -313,7 +313,7 @@ hi('LineNrAbove',   { fg = '#474550' })
 hi('LineNrBelow',   { fg = '#474550' })
 hi('SignColumn',    { fg = '#c9c4d2', bg = 'NONE' })
 hi('SignAdd',       { fg = '#c7bfff' })
-hi('SignChange',    { fg = '#c8c2e6' })
+hi('SignChange',    { fg = '#d6bee0' })
 hi('SignDelete',    { fg = '#ffb4ab' })
 hi('FoldColumn',    { fg = '#c9c4d2' })
 hi('Folded',        { fg = '#c9c4d2', bg = '#1c1b20' })
@@ -350,7 +350,7 @@ hi('DiffChange',    { bg = '#474361' })
 hi('DiffDelete',    { fg = '#ffb4ab',          bg = '#93000a' })
 hi('DiffText',      { bg = '#8a4375', bold = true })
 hi('Added',         { fg = '#c7bfff' })
-hi('Changed',       { fg = '#c8c2e6' })
+hi('Changed',       { fg = '#d6bee0' })
 hi('Removed',       { fg = '#ffb4ab' })
 
 ---------------------------------------------------------------------------
@@ -552,32 +552,32 @@ end
 -- Diagnostics.
 ---------------------------------------------------------------------------
 hi('DiagnosticError',                { fg = '#ffb4ab' })
-hi('DiagnosticWarn',                 { fg = '#c8c2e6' })
+hi('DiagnosticWarn',                 { fg = '#d6bee0' })
 hi('DiagnosticInfo',                 { fg = '#c8c2e6' })
 hi('DiagnosticHint',                 { fg = '#c7bfff' })
 hi('DiagnosticOk',                   { fg = '#c7bfff' })
 hi('DiagnosticUnnecessary',          { fg = '#928f9c', italic = true })
 
 hi('DiagnosticVirtualTextError',     { fg = '#ffb4ab',    bg = '#93000a' })
-hi('DiagnosticVirtualTextWarn',      { fg = '#c8c2e6', bg = '#201f24' })
+hi('DiagnosticVirtualTextWarn',      { fg = '#d6bee0', bg = '#201f24' })
 hi('DiagnosticVirtualTextInfo',      { fg = '#c8c2e6',bg = '#474361' })
 hi('DiagnosticVirtualTextHint',      { fg = '#c7bfff',  bg = '#5b529d' })
 hi('DiagnosticVirtualTextOk',        { fg = '#c7bfff', bold = true })
 
 hi('DiagnosticSignError',            { fg = '#ffb4ab' })
-hi('DiagnosticSignWarn',             { fg = '#c8c2e6' })
+hi('DiagnosticSignWarn',             { fg = '#d6bee0' })
 hi('DiagnosticSignInfo',             { fg = '#c8c2e6' })
 hi('DiagnosticSignHint',             { fg = '#c7bfff' })
 hi('DiagnosticSignOk',               { fg = '#c7bfff' })
 
 hi('DiagnosticFloatingError',        { fg = '#ffb4ab',    bg = '#93000a' })
-hi('DiagnosticFloatingWarn',         { fg = '#c8c2e6', bg = '#201f24' })
+hi('DiagnosticFloatingWarn',         { fg = '#d6bee0', bg = '#201f24' })
 hi('DiagnosticFloatingInfo',         { fg = '#c8c2e6',bg = '#474361' })
 hi('DiagnosticFloatingHint',         { fg = '#c7bfff',  bg = '#5b529d' })
 hi('DiagnosticFloatingOk',           { fg = '#c7bfff',  bg = '#5b529d' })
 
 hi('DiagnosticUnderlineError',       { sp = '#ffb4ab', undercurl = true })
-hi('DiagnosticUnderlineWarn',        { sp = '#c8c2e6', undercurl = true })
+hi('DiagnosticUnderlineWarn',        { sp = '#d6bee0', undercurl = true })
 hi('DiagnosticUnderlineInfo',        { sp = '#c8c2e6', undercurl = true })
 hi('DiagnosticUnderlineHint',        { sp = '#c7bfff', undercurl = true })
 hi('DiagnosticUnderlineOk',          { sp = '#c7bfff', undercurl = true })
@@ -643,7 +643,7 @@ hi('SnacksNotifierNormal',           { fg = '#e5e1e8', bg = '#201f24' })
 hi('SnacksNotifierBorder',           { fg = '#928f9c' })
 hi('SnacksNotifierTitle',            { fg = '#c7bfff', bold = true })
 hi('SnacksNotifierIconInfo',         { fg = '#c8c2e6' })
-hi('SnacksNotifierIconWarn',         { fg = '#c8c2e6' })
+hi('SnacksNotifierIconWarn',         { fg = '#d6bee0' })
 hi('SnacksNotifierIconError',        { fg = '#ffb4ab' })
 hi('SnacksNotifierIconDebug',        { fg = '#c9c4d2' })
 hi('SnacksNotifierIconTrace',        { fg = '#928f9c' })
@@ -673,13 +673,13 @@ hi('NeoTreeFloatTitle',   { fg = '#2f246e', bg = '#c7bfff', bold = true })
 hi('NeoTreeIndentBlank',  { fg = '#474550' })
 hi('NeoTreeIndentGuide',  { fg = '#474550' })
 hi('NeoTreeBufNr',        { fg = '#928f9c' })
-hi('NeoTreeGitDirty',     { fg = '#c8c2e6' })
+hi('NeoTreeGitDirty',     { fg = '#d6bee0' })
 hi('NeoTreeGitStaged',    { fg = '#c7bfff' })
 hi('NeoTreeGitMerge',     { fg = '#ffade2' })
 hi('NeoTreeGitRenamed',   { fg = '#c8c2e6' })
 hi('NeoTreeGitDeleted',   { fg = '#ffb4ab' })
 hi('NeoTreeGitUntracked', { fg = '#ffade2' })
-hi('NeoTreeGitUnstaged',  { fg = '#c8c2e6' })
+hi('NeoTreeGitUnstaged',  { fg = '#d6bee0' })
 hi('NeoTreeGitIgnored',   { fg = '#928f9c' })
 
 ---------------------------------------------------------------------------
@@ -707,10 +707,10 @@ hi('WhichKeyDesc',        { fg = '#c9c4d2' })
 -- Gitsigns.
 ---------------------------------------------------------------------------
 hi('GitSignsAdd',         { fg = '#c7bfff' })
-hi('GitSignsChange',      { fg = '#c8c2e6' })
+hi('GitSignsChange',      { fg = '#d6bee0' })
 hi('GitSignsDelete',      { fg = '#ffb4ab' })
 hi('GitSignsTopdelete',   { fg = '#ffb4ab' })
-hi('GitSignsChangedelete',{ fg = '#c8c2e6' })
+hi('GitSignsChangedelete',{ fg = '#d6bee0' })
 hi('GitSignsUntracked',   { fg = '#ffade2' })
 
 ---------------------------------------------------------------------------
@@ -840,12 +840,12 @@ hi('NoiceScrollFloat',      { bg = '#201f24' })
 hi('NotifyBackground',      { bg = '#201f24' })
 hi('NotifyBorder',          { fg = '#928f9c' })
 hi('NotifyErrorTitle',      { fg = '#ffb4ab', bold = true })
-hi('NotifyWarnTitle',       { fg = '#c8c2e6', bold = true })
+hi('NotifyWarnTitle',       { fg = '#d6bee0', bold = true })
 hi('NotifyInfoTitle',       { fg = '#c8c2e6', bold = true })
 hi('NotifyDebugTitle',      { fg = '#c9c4d2' })
 hi('NotifyTraceTitle',      { fg = '#928f9c' })
 hi('NotifyErrorIcon',       { fg = '#ffb4ab' })
-hi('NotifyWarnIcon',        { fg = '#c8c2e6' })
+hi('NotifyWarnIcon',        { fg = '#d6bee0' })
 hi('NotifyInfoIcon',        { fg = '#c8c2e6' })
 hi('NotifyDebugIcon',       { fg = '#c9c4d2' })
 hi('NotifyTraceIcon',       { fg = '#928f9c' })

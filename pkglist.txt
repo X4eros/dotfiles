@@ -124,7 +124,7 @@ nvidia-settings
 nwg-look
 onlyoffice-bin
 os-prober
-paru-git
+paru
 pavucontrol
 perl-image-exiftool
 pinta
@@ -143,7 +143,6 @@ qt6-virtualkeyboard
 qt6ct
 rebuild-detector
 reflector
-rust
 s-nail
 sbctl
 sbsigntools
