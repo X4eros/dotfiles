@@ -1,5 +1,6 @@
 cheatengine-bin
 choir-overlay-git
+cpuid-fault-emulation-dkms
 davinci-resolve-studio
 kora-icon-theme
 spotifast-bin

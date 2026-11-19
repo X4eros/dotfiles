@@ -1,0 +1,13 @@
+schema_version = 1
+
+[browser]
+always_show_status_bar = true
+always_show_tab_bar = false
+compact_menus = false
+preview_width = 227
+show_hidden = true
+show_size_caption = true
+sidebar_width = 160
+terminal_command = "ghostty --working-directory=\"$PWD\""
+typing_mode = "typeahead"
+view_mode = "grid"

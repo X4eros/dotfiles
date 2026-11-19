@@ -10,7 +10,7 @@
 # Applications and session
 "Mod+Return" = "spawn ghostty"
 "Mod+Q" = "window-close"
-"Mod+E" = "spawn thunar"
+"Mod+E" = "spawn luciole"
 "Mod+B" = "spawn helium-browser"
 "Ctrl+Shift+Escape" = "spawn missioncenter"
 

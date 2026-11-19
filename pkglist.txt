@@ -101,6 +101,7 @@ logrotate
 loupe
 lsp-plugins
 lsscsi
+luciole-git
 lvm2
 man-pages
 mangojuice
@@ -159,13 +160,9 @@ steam
 stow
 systemd-boot-cachyos-signed
 tailscale
-thunar
-thunar-archive-plugin
-thunar-volman
 tpm2-tools
 translate-shell
 ttf-firacode-nerd
-tumbler
 ufw
 umbriel
 umu-launcher
@@ -176,8 +173,8 @@ wf-recorder
 wget
 wlsunset
 wqy-zenhei
-xarchiver
 xdg-desktop-portal-umbriel
+xdg-terminal-exec
 xfsprogs
 xl2tpd
 xorg-xhost
