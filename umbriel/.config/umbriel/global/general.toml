@@ -36,7 +36,7 @@ back_and_forth = true                       # Re-select active workspace to swit
 empty_above = false                         # Keep one empty workspace above active range
 
 [[workspace]]
-index = 4
+index = 5
 layout.mode = "stacking"
 
 # ─────────────────────── Overview and Hot Corners ───────────────────────────

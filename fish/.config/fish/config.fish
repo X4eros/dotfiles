@@ -2,7 +2,7 @@ if test -f /usr/share/cachyos-fish-config/cachyos-config.fish
     source /usr/share/cachyos-fish-config/cachyos-config.fish
 end
 
-export EDITOR=nvim
+export EDITOR=helix
 export PATH="$HOME/.cargo/bin:$PATH"
 export TERMINAL="ghostty"
 

@@ -22,7 +22,7 @@
         "lossless_performance": false,
         "lossless_hdr": false,
         "lossless_present": false,
-        "playtime": 10691,
+        "playtime": 14944,
         "hidden": false,
         "no_sleep": true,
         "category": false,
@@ -33,7 +33,7 @@
         "steam_user": "",
         "disable_umu": true,
         "runtime": "disable-runtime",
-        "last_played": "2026-11-14T01:30:54.338642",
+        "last_played": "2026-11-24T18:58:28.312211",
         "discord_rpc": ""
     }
 ]

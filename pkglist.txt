@@ -18,6 +18,7 @@ bluez-utils
 bpftune-git
 btop
 btrfs-assistant
+cachyos-drm-awaiter
 cachyos-eac-signing-key
 cachyos-fish-config
 cachyos-hello
@@ -41,7 +42,6 @@ cliphist
 compsize
 cpupower
 ddcutil
-dex
 dmraid
 dnsmasq
 duf
@@ -73,6 +73,7 @@ gvfs-smb
 handbrake
 hdparm
 helium-browser-bin
+helix
 hwdetect
 inetutils
 inter-font
@@ -89,8 +90,6 @@ libopenraw
 libva-nvidia-driver
 limine-mkinitcpio-hook
 limine-snapper-sync
-linux-cachyos-eac
-linux-cachyos-eac-nvidia-open
 linux-cachyos-headers
 linux-cachyos-nvidia-open
 linux-cachyos-rc
@@ -110,7 +109,6 @@ meld
 mission-center
 mpv
 mtools
-neovim
 netctl
 networkmanager
 nfs-utils
@@ -139,7 +137,6 @@ punktfunk-host
 punktfunk-scripting
 punktfunk-web
 pv
-python-pipx
 qt6-virtualkeyboard
 qt6ct
 rebuild-detector
@@ -149,8 +146,6 @@ sbctl
 sbsigntools
 scdoc
 sg3_utils
-shelly
-shelly-flatpak-backend
 slurp
 smartmontools
 sof-firmware
@@ -164,7 +159,7 @@ tpm2-tools
 translate-shell
 ttf-firacode-nerd
 ufw
-umbriel
+umbriel-git
 umu-launcher
 unrar
 usb_modeswitch
@@ -173,7 +168,7 @@ wf-recorder
 wget
 wlsunset
 wqy-zenhei
-xdg-desktop-portal-umbriel
+xdg-desktop-portal-umbriel-git
 xdg-terminal-exec
 xfsprogs
 xl2tpd

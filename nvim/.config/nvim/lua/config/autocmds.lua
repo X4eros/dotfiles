@@ -6,18 +6,12 @@
 --
 -- Or remove existing autocmds by their group name (which is prefixed with `lazyvim_` for the defaults)
 -- e.g. vim.api.nvim_del_augroup_by_name("lazyvim_wrap_spell")
-
--- Open explorer on startup
 vim.api.nvim_create_autocmd("VimEnter", {
-  desc = "Open snacks explorer on startup",
+  group = vim.api.nvim_create_augroup("snacks_explorer_startup", { clear = true }),
   callback = function()
-    -- Ensure we are in a dashboard or empty buffer before opening
-    if vim.fn.argc() == 0 then
-      -- If you use the default Snacks Explorer:
-      require("snacks").explorer()
-
-      -- OR if you use neo-tree, uncomment the next line:
-      -- vim.cmd("Neotree toggle")
+    -- Only open if not viewing a dashboard-only session or headless
+    if #vim.api.nvim_list_uis() > 0 then
+      Snacks.explorer({ cwd = LazyVim.root(), enter = false })
     end
   end,
 })
