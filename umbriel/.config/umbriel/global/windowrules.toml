@@ -9,6 +9,7 @@
 [[window_rule]]
 blur = true
 blur_optimized = true
+default_floating_size = { width = 0.4, height = 0.4 }
 
 [[window_rule]]
 match.is_alone = true
@@ -16,7 +17,7 @@ default_scrolling_extent = 0.75
 
 [[window_rule]]
 match.is_floating = true
-title_bar = "forced"
+title_bar = "negotiated"
 
 # Noctalia settings
 [[window_rule]]

@@ -21,6 +21,7 @@ files = [
 
 [include.optional]
 files = [
+    "noctalia-shaders.toml",
     #"dms/keybinds.toml",
     "noctalia/keybinds.toml",
     "noctalia.toml",

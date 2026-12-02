@@ -29,6 +29,7 @@ cachyos-mirrorlist
 cachyos-packageinstaller
 cachyos-plymouth-bootanimation
 cachyos-rate-mirrors
+cachyos-recovery
 cachyos-settings
 cachyos-snapper-support
 cachyos-v3-mirrorlist

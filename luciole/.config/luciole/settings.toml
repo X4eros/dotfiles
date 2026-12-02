@@ -3,6 +3,7 @@ schema_version = 1
 [browser]
 always_show_status_bar = true
 always_show_tab_bar = false
+chooser_show_hidden = true
 chooser_show_preview = true
 preview_width = 238
 show_hidden = true
