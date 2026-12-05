@@ -1,6 +1,7 @@
 theme = noctalia
 font-family = "Firacode Nerd Font"
-background-opacity = 0.75
+background-opacity = 0.8
+background-blur = 1
 custom-shader = shaders/cursor_warp.glsl
 
 window-width = 100

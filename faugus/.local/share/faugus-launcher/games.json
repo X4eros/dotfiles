@@ -34,6 +34,9 @@
         "disable_umu": true,
         "runtime": "disable-runtime",
         "last_played": "2026-11-24T18:58:28.312211",
-        "discord_rpc": ""
+        "discord_rpc": "",
+        "wayland": "",
+        "wow64": "",
+        "gpu": ""
     }
 ]
