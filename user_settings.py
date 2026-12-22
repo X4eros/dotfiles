@@ -11,4 +11,7 @@ user_settings = {
 
     "PROTON_DISCORD_BRIDGE" : "1",
     "PROTON_ENABLE_WAYLAND" : "1",
+    "PROTON_VKD3D_DESCRIPTOR_HEAP" : "1",
+
+    "WINEDLLOVERRIDES": "version,winmm=n,b",
 }

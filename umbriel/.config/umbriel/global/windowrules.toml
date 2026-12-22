@@ -12,6 +12,10 @@ blur_optimized = true
 default_floating_size = { width = 0.4, height = 0.4 }
 
 [[window_rule]]
+match.is_focused = false
+opacity = 0.85
+
+[[window_rule]]
 match.is_alone = true
 default_scrolling_extent = 0.75
 
