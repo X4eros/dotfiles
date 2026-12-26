@@ -1,0 +1,17 @@
+{
+  "github": {
+    "limit": 60,
+    "remaining": 54,
+    "reset": 1798205909
+  },
+  "feeds": {
+    "app-update:irori": "tag:github.com,2008:Repository/1431373952/v1.6.8@2026-12-20T21:31:11Z\ntag:github.com,2008:Repository/1431373952/v1.6.7@2026-12-17T03:10:09Z\ntag:github.com,2008:Repository/1431373952/v1.6.5@2026-12-13T04:09:06Z\ntag:github.com,2008:Repository/1431373952/v1.6.0@2026-12-10T04:44:03Z\ntag:github.com,2008:Repository/1431373952/v1.5.0@2026-12-04T08:42:42Z\ntag:github.com,2008:Repository/1431373952/v1.4.1@2026-12-01T13:21:48Z\ntag:github.com,2008:Repository/1431373952/v1.4.0@2026-11-30T15:39:47Z\ntag:github.com,2008:Repository/1431373952/v1.3.1@2026-11-27T15:40:20Z\ntag:github.com,2008:Repository/1431373952/v1.3.0@2026-11-27T06:12:27Z\ntag:github.com,2008:Repository/1431373952/v1.2.0@2026-11-25T23:30:35Z",
+    "tool-versions:dxvk": "tag:github.com,2008:Repository/106558568/v3.2.1@2026-12-08T13:40:04Z\ntag:github.com,2008:Repository/106558568/v3.2@2026-11-26T16:02:58Z\ntag:github.com,2008:Repository/106558568/v3.1.1@2026-09-19T11:33:46Z\ntag:github.com,2008:Repository/106558568/v3.1@2026-08-28T16:23:29Z\ntag:github.com,2008:Repository/106558568/v3.0.2@2026-07-23T09:32:43Z\ntag:github.com,2008:Repository/106558568/v3.0.1@2026-07-23T09:32:03Z\ntag:github.com,2008:Repository/106558568/v3.0@2026-07-23T09:00:55Z\ntag:github.com,2008:Repository/106558568/v2.7.1@2025-10-11T16:24:01Z\ntag:github.com,2008:Repository/106558568/v2.7@2025-07-05T17:04:17Z\ntag:github.com,2008:Repository/106558568/v2.6.2@2025-06-10T14:24:04Z",
+    "tool-versions:vkd3d": "tag:github.com,2008:Repository/593188723/v3.2@2026-12-07T15:19:50Z\ntag:github.com,2008:Repository/593188723/v3.1@2026-11-18T00:28:50Z\ntag:github.com,2008:Repository/593188723/v2.14.1@2026-02-03T22:41:32Z\ntag:github.com,2008:Repository/593188723/v2.14@2024-12-14T16:45:11Z\ntag:github.com,2008:Repository/593188723/v2.13@2024-06-21T16:47:22Z\ntag:github.com,2008:Repository/593188723/v2.12@2024-03-15T18:12:35Z\ntag:github.com,2008:Repository/593188723/v2.11.1@2024-01-04T14:59:38Z\ntag:github.com,2008:Repository/593188723/v2.11@2023-11-26T03:29:20Z\ntag:github.com,2008:Repository/593188723/v2.10@2023-09-15T19:15:11Z\ntag:github.com,2008:Repository/593188723/v2.6@2023-09-24T18:11:58Z"
+  },
+  "etags": {
+    "app-update:irori": "W/\"e0de7eedeccbcbff0ff29bce3cb22b1696b5dcfa0deaaed932eaaf175d2580c1\"",
+    "tool-versions:dxvk": "W/\"958707254f98c6437128c2ea0b65653428e4f26edcb513f647054db1153dfd64\"",
+    "tool-versions:vkd3d": "W/\"7810f75848c7139da3c1b055c1678f32525306b5870e5d88194bc8b174b2cc95\""
+  }
+}

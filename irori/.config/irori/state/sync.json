@@ -1,0 +1,28 @@
+{
+  "device_id": "7cf6aaac41dd74ca6ae0058712dd48fe",
+  "registers": {
+    "favourites": {},
+    "hidden": {},
+    "ratings": {},
+    "play_status": {},
+    "categories": {},
+    "category_games": {},
+    "overrides": {},
+    "backlog_goals": {},
+    "playtime_removed": {}
+  },
+  "known_playtime": [],
+  "clock": 0,
+  "synced": null,
+  "last": {
+    "at": "2026-12-24T19:04:21.850304131Z",
+    "error": "Choose an rclone remote",
+    "devices": [],
+    "changed": 0,
+    "sessions_added": 0,
+    "skipped": [],
+    "newer_version": false
+  },
+  "last_success": null,
+  "conflicts": []
+}

@@ -1,0 +1,37 @@
+{
+  "views": [
+    {
+      "id": 1,
+      "builtin": "recentlyAdded",
+      "filter": {
+        "store": "All",
+        "account": null,
+        "platform": null,
+        "install": "any",
+        "favourites_only": false,
+        "hidden": "hide",
+        "offline_only": false,
+        "hide_third_party": false,
+        "updates_only": false,
+        "hide_unavailable": false,
+        "categories": [],
+        "released": "any",
+        "systems": [],
+        "statuses": [],
+        "max_age": null,
+        "include_unrated": false,
+        "modes": [],
+        "genres": [],
+        "tags": [],
+        "developers": [],
+        "publishers": [],
+        "sort": "DateAdded",
+        "descending": false,
+        "group": "none"
+      }
+    }
+  ],
+  "seeded": true,
+  "trimmed": true,
+  "nextId": 1
+}

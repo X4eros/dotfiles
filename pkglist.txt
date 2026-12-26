@@ -51,7 +51,6 @@ efitools
 ethtool
 exfatprogs
 f2fs-tools
-faugus-launcher
 ffmpegthumbnailer
 fsarchiver
 fuse2

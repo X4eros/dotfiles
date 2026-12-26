@@ -1,0 +1,9 @@
+{
+  "current": {
+    "home": "/home/x4eros",
+    "appimageDir": "/home/x4eros/Applications",
+    "config": "/home/x4eros/.config/irori",
+    "data": "/home/x4eros/.local/share/irori",
+    "cache": "/home/x4eros/.cache/irori"
+  }
+}

@@ -1,0 +1,1584 @@
+{
+  "games": {
+    "steam:1030300": {
+      "total": 56,
+      "unlocked": 48,
+      "hardcore": 0,
+      "points_total": 0,
+      "points_unlocked": 0,
+      "beaten": false,
+      "mastered": false,
+      "updated": 1798139951,
+      "unlocked_ids": [
+        "ALL_CRESTS",
+        "ALL_MAPS",
+        "ALL_MASKS",
+        "ALL_SILK_HEARTS",
+        "ALL_SILK_SKILLS",
+        "ALL_SILK_SPOOLS",
+        "ALL_TOOLS",
+        "BAY_DEFEAT_BLUEBLOOD",
+        "BAY_GET_SUB",
+        "BELLHOME",
+        "BELLWAYS_FULL",
+        "BELLWAY_MELODY",
+        "CITADEL_SONG",
+        "COMPLETION",
+        "DEFEATED_BELLBEAST",
+        "DEFEATED_COGWORK_DANCERS",
+        "DEFEATED_CORAL_KING",
+        "DEFEATED_FIRST_SINNER",
+        "DEFEATED_FLOWER_QUEEN",
+        "DEFEATED_GREEN_PRINCE",
+        "DEFEATED_HUNTER_QUEEN",
+        "DEFEATED_LACE_1",
+        "DEFEATED_LACE_2",
+        "DEFEATED_LAST_JUDGE_1",
+        "DEFEATED_PHANTOM_1",
+        "DEFEATED_SONG_GOLEM",
+        "DEFEATED_TROBBIO",
+        "DEFEATED_WIDOW",
+        "ENDING_A",
+        "ENDING_C",
+        "ENDING_D",
+        "ENDING_E",
+        "EVA_FINAL_QUEST",
+        "FIRST_CREST",
+        "FIRST_MASK",
+        "FIRST_SILK_SKILL",
+        "FIRST_SILK_SPOOL",
+        "FIRST_TOOL",
+        "FIRST_WISH",
+        "FLEAS_ALL",
+        "FLEAS_HALF",
+        "GARMOND_FINAL_QUEST",
+        "GOURMAND_WISH",
+        "JOURNAL_HALF",
+        "PINSTRESS_WISH",
+        "SHAKRA_FINAL_QUEST",
+        "TUBES_FULL",
+        "WHITE_FLOWER_GAINED"
+      ],
+      "recent": [
+        {
+          "id": "COMPLETION",
+          "name": "Completion",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/e4384189b3e5647093b44fbcb2be217c3fa98b62.jpg",
+          "at": "2026-12-24T12:10:11Z",
+          "rarity": 17.2,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ENDING_E",
+          "name": "Sister of the Void",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/a5599608cd3d75a66cdb26dfce169ab24c3b075d.jpg",
+          "at": "2026-12-24T12:07:31Z",
+          "rarity": 29.9,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "DEFEATED_FLOWER_QUEEN",
+          "name": "Seed",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/35a5fec5d59538ef4c24e0fba6948e67f12ccb5d.jpg",
+          "at": "2026-12-24T07:50:09Z",
+          "rarity": 33.5,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "BAY_DEFEAT_BLUEBLOOD",
+          "name": "Marauder",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/19fede5ccb968097ddcf8ed8956cb18b740ff7f8.jpg",
+          "at": "2026-12-20T13:48:44Z",
+          "rarity": 13.3,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "BAY_GET_SUB",
+          "name": "Voyager",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/ccc3290b1936bbe76c565eafdf92f3b1cf1b2ec8.jpg",
+          "at": "2026-12-18T11:53:34Z",
+          "rarity": 16.5,
+          "points": 0,
+          "hardcore": false
+        }
+      ],
+      "rarest": {
+        "id": "BAY_DEFEAT_BLUEBLOOD",
+        "name": "Marauder",
+        "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/19fede5ccb968097ddcf8ed8956cb18b740ff7f8.jpg",
+        "at": "2026-12-20T13:48:44Z",
+        "rarity": 13.3,
+        "points": 0,
+        "hardcore": false
+      },
+      "history": [
+        {
+          "id": "COMPLETION",
+          "name": "Completion",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/e4384189b3e5647093b44fbcb2be217c3fa98b62.jpg",
+          "at": "2026-12-24T12:10:11Z",
+          "rarity": 17.2,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ENDING_E",
+          "name": "Sister of the Void",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/a5599608cd3d75a66cdb26dfce169ab24c3b075d.jpg",
+          "at": "2026-12-24T12:07:31Z",
+          "rarity": 29.9,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "DEFEATED_FLOWER_QUEEN",
+          "name": "Seed",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/35a5fec5d59538ef4c24e0fba6948e67f12ccb5d.jpg",
+          "at": "2026-12-24T07:50:09Z",
+          "rarity": 33.5,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "BAY_DEFEAT_BLUEBLOOD",
+          "name": "Marauder",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/19fede5ccb968097ddcf8ed8956cb18b740ff7f8.jpg",
+          "at": "2026-12-20T13:48:44Z",
+          "rarity": 13.3,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "BAY_GET_SUB",
+          "name": "Voyager",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/ccc3290b1936bbe76c565eafdf92f3b1cf1b2ec8.jpg",
+          "at": "2026-12-18T11:53:34Z",
+          "rarity": 16.5,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "WHITE_FLOWER_GAINED",
+          "name": "Remembrance",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/cad15d0d414daeff1d466dbdb9725bd0ef70ec06.jpg",
+          "at": "2025-12-28T19:15:13Z",
+          "rarity": 32.5,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "DEFEATED_GREEN_PRINCE",
+          "name": "Lamenter",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/a071ee201b3230c3421b1e3cf446d86e61d24519.jpg",
+          "at": "2025-12-28T19:00:18Z",
+          "rarity": 29.1,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ALL_MAPS",
+          "name": "Cartographer",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/5274283d871a3a1726a2db9710eb4093631de268.jpg",
+          "at": "2025-12-28T18:29:44Z",
+          "rarity": 29.5,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "DEFEATED_HUNTER_QUEEN",
+          "name": "Diva",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/455d4c40b7511c668106becdbb3d24c100fa8aff.jpg",
+          "at": "2025-12-28T18:13:04Z",
+          "rarity": 32.7,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ALL_MASKS",
+          "name": "Masked",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/7916677f494071e74ab6f845cb778a0baaf65fd5.jpg",
+          "at": "2025-12-28T17:34:56Z",
+          "rarity": 23.8,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "DEFEATED_CORAL_KING",
+          "name": "Tyrant",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/504597992f163a8a9328d9b0d7156b3362146d77.jpg",
+          "at": "2025-12-28T14:36:22Z",
+          "rarity": 33.7,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ALL_TOOLS",
+          "name": "Arsenal",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/64fa428703c6b891fd3f454afaac3bea4b4039d1.jpg",
+          "at": "2025-12-28T14:04:49Z",
+          "rarity": 21.5,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "PINSTRESS_WISH",
+          "name": "Fatal Resolve",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/52ce18a42124ab6f262fb1ff58601d5a6f69f8ef.jpg",
+          "at": "2025-12-28T13:04:45Z",
+          "rarity": 32.3,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "GARMOND_FINAL_QUEST",
+          "name": "Hero's Call",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/54735ddde7c65925ed533136cddde2f0cb4ec52a.jpg",
+          "at": "2025-12-28T12:47:09Z",
+          "rarity": 30.8,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ALL_SILK_SKILLS",
+          "name": "Woven",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/711c759ff9066ed10c39f3075d169f6970fe670f.jpg",
+          "at": "2025-12-27T10:23:21Z",
+          "rarity": 30.4,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ALL_CRESTS",
+          "name": "Consumed",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/8868a841d9f6cda1174a3e0c9337920cd6b6996b.jpg",
+          "at": "2025-11-10T17:26:40Z",
+          "rarity": 31.4,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ALL_SILK_SPOOLS",
+          "name": "Extended",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/4d4e2b317ed2bfa5800675742524f8fd1a9ed2f6.jpg",
+          "at": "2025-11-10T17:19:51Z",
+          "rarity": 24.4,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "BELLWAY_MELODY",
+          "name": "Bonded",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/6edbccd7149e1ee90f5345f9fdb1d8ae81ef06fe.jpg",
+          "at": "2025-11-10T10:39:05Z",
+          "rarity": 38.8,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ENDING_C",
+          "name": "Snared Silk",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/c91cefb630dcfab9099f9de5301774ec826d8161.jpg",
+          "at": "2025-11-10T10:14:54Z",
+          "rarity": 39.2,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "EVA_FINAL_QUEST",
+          "name": "Entwined",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/6772e6e8b083425dffb3c4b3cf947c1c46767e71.jpg",
+          "at": "2025-11-10T10:04:08Z",
+          "rarity": 26.6,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ENDING_D",
+          "name": "Twisted Child",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/1a91ca65b0f0fe1cca1f0050bffa54ea7cdf5244.jpg",
+          "at": "2025-11-10T09:44:46Z",
+          "rarity": 17.6,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ENDING_A",
+          "name": "Weaver Queen",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/23df2eddefc96b35b4ffd9f291a816229e50b57c.jpg",
+          "at": "2025-11-09T21:39:43Z",
+          "rarity": 40.6,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ALL_SILK_HEARTS",
+          "name": "Regenerated",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/1148e53d5794f5e5666c5bc2e0a8f82e2be93e2e.jpg",
+          "at": "2025-11-09T21:27:55Z",
+          "rarity": 33.9,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "DEFEATED_LACE_2",
+          "name": "White Knight",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/150935e5e3a5b1000e83032829a693f871326e34.jpg",
+          "at": "2025-11-09T21:26:36Z",
+          "rarity": 46.2,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "CITADEL_SONG",
+          "name": "Harmonious",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/ecd88a236d01de183278805373acfc4e65c3784e.jpg",
+          "at": "2025-11-09T20:57:44Z",
+          "rarity": 47.8,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "TUBES_FULL",
+          "name": "Transported",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/797f04d75564c683ed7fa51ac6b66e922a2ad84f.jpg",
+          "at": "2025-11-09T20:52:46Z",
+          "rarity": 45.6,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "FLEAS_ALL",
+          "name": "Fleafriend",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/85d79e525987607b323cb7ba2f1177c70d921d84.jpg",
+          "at": "2025-11-09T17:52:37Z",
+          "rarity": 35.2,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "SHAKRA_FINAL_QUEST",
+          "name": "Trail's End",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/63c76c65e6e05301678fc1a3c528045a8cc54575.jpg",
+          "at": "2025-11-09T17:11:29Z",
+          "rarity": 42.3,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "BELLWAYS_FULL",
+          "name": "Connected",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/22af3edce928bb5e213d5db3ef03e5a7bf6be9d5.jpg",
+          "at": "2025-11-09T16:08:35Z",
+          "rarity": 44.0,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "DEFEATED_FIRST_SINNER",
+          "name": "Heretic",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/ff09e7204911e0d213d2e75ba535112ccc005a50.jpg",
+          "at": "2025-11-09T15:54:30Z",
+          "rarity": 40.5,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "GOURMAND_WISH",
+          "name": "Glutton",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/550244d631259d001fbc57aa772628691d4894ae.jpg",
+          "at": "2025-11-09T11:51:46Z",
+          "rarity": 42.4,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "DEFEATED_TROBBIO",
+          "name": "Tragedian",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/1b40a2e64093d4fa38218d61e0980970ac143b80.jpg",
+          "at": "2025-11-03T21:34:02Z",
+          "rarity": 51.6,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "BELLHOME",
+          "name": "Resident",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/7e34a5cdb17062b939748eb15066a44d5b0114f0.jpg",
+          "at": "2025-11-03T12:10:40Z",
+          "rarity": 46.5,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "DEFEATED_COGWORK_DANCERS",
+          "name": "Last Dance",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/7f8569d8a92aa94317ca9500d3ce0956d1ab3fb5.jpg",
+          "at": "2025-11-03T10:49:47Z",
+          "rarity": 56.9,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "JOURNAL_HALF",
+          "name": "Keen Hunter",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/43386e420aedc8ed92ef286c4b7ccabc91b6a9f4.jpg",
+          "at": "2025-11-03T09:24:59Z",
+          "rarity": 53.7,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "FLEAS_HALF",
+          "name": "Flea Finder",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/981a17e1f83061b2dd64724b1b9bb6a3bb8de471.jpg",
+          "at": "2025-11-03T08:57:06Z",
+          "rarity": 50.2,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "DEFEATED_PHANTOM_1",
+          "name": "Grey Ghost",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/1437a98c738c7abc16366a81505b61b50605a931.jpg",
+          "at": "2025-10-27T16:58:38Z",
+          "rarity": 47.3,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "DEFEATED_LAST_JUDGE_1",
+          "name": "Judge",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/c9adb431ea87c9912d58166bde7acbf9c52c8659.jpg",
+          "at": "2025-10-23T19:42:45Z",
+          "rarity": 59.1,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "FIRST_MASK",
+          "name": "Protected",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/25e4cf2ca80fc6fab8695433378aada8f4efbe03.jpg",
+          "at": "2025-10-23T00:42:13Z",
+          "rarity": 62.1,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "FIRST_SILK_SPOOL",
+          "name": "Restored",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/5c23c27ee2ca186fa35ac7e74fd027dd3507f834.jpg",
+          "at": "2025-10-23T00:32:44Z",
+          "rarity": 65.8,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "DEFEATED_WIDOW",
+          "name": "Fanatic",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/27d60711d57bc5e263ba787f731be7fc5d8b17c7.jpg",
+          "at": "2025-10-22T23:57:03Z",
+          "rarity": 64.6,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "FIRST_CREST",
+          "name": "Claimed",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/78a69856138d377fe00fd3c988960f795391fb5c.jpg",
+          "at": "2025-10-22T19:56:24Z",
+          "rarity": 70.4,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "DEFEATED_SONG_GOLEM",
+          "name": "Servant",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/62d9be89e0362b89d4e63632cb00c4584970c098.jpg",
+          "at": "2025-10-21T16:26:57Z",
+          "rarity": 74.3,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "DEFEATED_LACE_1",
+          "name": "Pharloom's Welcome",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/3851723da35a65dae364366513aaa32297ccb537.jpg",
+          "at": "2025-10-21T15:09:03Z",
+          "rarity": 76.5,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "FIRST_WISH",
+          "name": "Granted",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/4cae086731038d810d9df5af8977a24b4dc87a44.jpg",
+          "at": "2025-10-20T19:50:34Z",
+          "rarity": 81.3,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "DEFEATED_BELLBEAST",
+          "name": "Liberated",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/a3806725642c2918243b8db87d3e99a49e1f16e4.jpg",
+          "at": "2025-10-20T19:42:09Z",
+          "rarity": 84.9,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "FIRST_SILK_SKILL",
+          "name": "Bound",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/a34b4da6c1652ec31603b82de0e983173917b2ad.jpg",
+          "at": "2025-10-20T19:34:11Z",
+          "rarity": 86.9,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "FIRST_TOOL",
+          "name": "Equipped",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/42d64a86bb4d50c2574612892ccdde465a020a54.jpg",
+          "at": "2025-10-20T18:47:22Z",
+          "rarity": 89.4,
+          "points": 0,
+          "hardcore": false
+        }
+      ]
+    },
+    "steam:291550": {
+      "total": 65,
+      "unlocked": 45,
+      "hardcore": 0,
+      "points_total": 0,
+      "points_unlocked": 0,
+      "beaten": false,
+      "mastered": false,
+      "updated": 1798139978,
+      "unlocked_ids": [
+        "ACH_10_PistolHeroLevel10",
+        "ACH_11_LanceHeroLevel10",
+        "ACH_12_SpearHeroLevel10",
+        "ACH_13_KatarsHeroLevel10",
+        "ACH_14_AxeHeroLevel10",
+        "ACH_16_FistsHeroLevel10",
+        "ACH_18_PlayFFA",
+        "ACH_19_PlayMatchmakingSilver",
+        "ACH_1_GoldEarnedBronze",
+        "ACH_20_PlayRanked",
+        "ACH_21_PlayMatchmakingBronze",
+        "ACH_22_Play2v2Unranked",
+        "ACH_23_Play2v2Ranked",
+        "ACH_25_KillBronze",
+        "ACH_26_KillSilver",
+        "ACH_27_KillGold",
+        "ACH_28_Wins1",
+        "ACH_29_Wins2",
+        "ACH_2_GoldEarnedSilver",
+        "ACH_30_Wins3",
+        "ACH_31_2HeroesLevel5",
+        "ACH_32_5HeroesLevel10",
+        "ACH_33_10HeroesLevel10",
+        "ACH_34_DoubleKill25",
+        "ACH_35_KillThrowsBronze",
+        "ACH_36_3Stock",
+        "ACH_37_GavityCancelSigKillsBronze",
+        "ACH_39_RedLastStockKillsBronze",
+        "ACH_3_GoldEarnedGold",
+        "ACH_40_CannonHeroLevel10",
+        "ACH_41_OrbHeroLevel10",
+        "ACH_42_GreatswordHeroLevel10",
+        "ACH_45_SlideChargeSigKillsBronze",
+        "ACH_46_BouncyBombMultiHit",
+        "ACH_47_SixKOsInTeamGame",
+        "ACH_4_AccountLevelBronze",
+        "ACH_50_BootsHeroLevel10",
+        "ACH_57_AccountLevelExpansion2",
+        "ACH_58_ChakramHeroLevel10",
+        "ACH_5_AccountLevelBronze2",
+        "ACH_62_Ranked1v1LightOnlyKO10",
+        "ACH_6_AccountLevelSilver",
+        "ACH_7_AccountLevelGold",
+        "ACH_8_HammerHeroLevel10",
+        "ACH_9_SwordHeroLevel10"
+      ],
+      "recent": [
+        {
+          "id": "ACH_40_CannonHeroLevel10",
+          "name": "Cannon Fodder",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/e1f6cf9264ee1d95a7eec4afca723b1850298f53.jpg",
+          "at": "2025-05-26T22:30:29Z",
+          "rarity": 3.2,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_10_PistolHeroLevel10",
+          "name": "Pew Pew Pew",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/14118704dd66bbaaa549ca9581411cffa49a1e4f.jpg",
+          "at": "2025-05-26T18:09:12Z",
+          "rarity": 6.6,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_30_Wins3",
+          "name": "All I Do Is Win",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/92cefadc947c16c6c3328a5def7cf3bc0869d092.jpg",
+          "at": "2025-05-19T16:56:44Z",
+          "rarity": 5.4,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_57_AccountLevelExpansion2",
+          "name": "Halfway There! Right!?",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/8b5f61394a237f03bd0ed7230eb88acd50045790.jpg",
+          "at": "2025-05-16T22:26:15Z",
+          "rarity": 3.0,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_27_KillGold",
+          "name": "I Believe You Can Fly",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/889c35ffa1566cae601dbe03fcd192c9fa66a068.jpg",
+          "at": "2025-05-02T16:11:48Z",
+          "rarity": 5.6,
+          "points": 0,
+          "hardcore": false
+        }
+      ],
+      "rarest": {
+        "id": "ACH_58_ChakramHeroLevel10",
+        "name": "The Split Difference",
+        "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/3717dfb855b406f73c8ab6178ac4a8f82265ca70.jpg",
+        "at": "2025-03-17T18:46:58Z",
+        "rarity": 0.5,
+        "points": 0,
+        "hardcore": false
+      },
+      "history": [
+        {
+          "id": "ACH_40_CannonHeroLevel10",
+          "name": "Cannon Fodder",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/e1f6cf9264ee1d95a7eec4afca723b1850298f53.jpg",
+          "at": "2025-05-26T22:30:29Z",
+          "rarity": 3.2,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_10_PistolHeroLevel10",
+          "name": "Pew Pew Pew",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/14118704dd66bbaaa549ca9581411cffa49a1e4f.jpg",
+          "at": "2025-05-26T18:09:12Z",
+          "rarity": 6.6,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_30_Wins3",
+          "name": "All I Do Is Win",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/92cefadc947c16c6c3328a5def7cf3bc0869d092.jpg",
+          "at": "2025-05-19T16:56:44Z",
+          "rarity": 5.4,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_57_AccountLevelExpansion2",
+          "name": "Halfway There! Right!?",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/8b5f61394a237f03bd0ed7230eb88acd50045790.jpg",
+          "at": "2025-05-16T22:26:15Z",
+          "rarity": 3.0,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_27_KillGold",
+          "name": "I Believe You Can Fly",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/889c35ffa1566cae601dbe03fcd192c9fa66a068.jpg",
+          "at": "2025-05-02T16:11:48Z",
+          "rarity": 5.6,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_3_GoldEarnedGold",
+          "name": "The Midas Touch",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/fffc35135a266c82ca66c882a76da75a43d04f02.jpg",
+          "at": "2025-05-01T13:06:11Z",
+          "rarity": 4.0,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_16_FistsHeroLevel10",
+          "name": "Knuckle Sandwich",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/73f7f13739bc0178eabdb81354055cff5cd78b55.jpg",
+          "at": "2025-04-18T21:23:19Z",
+          "rarity": 8.4,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_33_10HeroesLevel10",
+          "name": "Putting in Work",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/44b635afd88f9139eb54cb00f611fd8fd04e5e5f.jpg",
+          "at": "2025-04-18T21:23:19Z",
+          "rarity": 3.1,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_34_DoubleKill25",
+          "name": "Twice as Nice",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/5b38a313bc759f7710f4ea6419a00e85a5815866.jpg",
+          "at": "2025-04-13T21:13:07Z",
+          "rarity": 12.4,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_14_AxeHeroLevel10",
+          "name": "Not an Axe-ident",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/c52063265004a72471e9cdc01c848715598af808.jpg",
+          "at": "2025-04-11T20:18:19Z",
+          "rarity": 6.0,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_8_HammerHeroLevel10",
+          "name": "It's Hammer Time",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/4fa04625c9122432c67dec54c465ed2caf0b7f4e.jpg",
+          "at": "2025-04-10T21:50:41Z",
+          "rarity": 6.1,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_41_OrbHeroLevel10",
+          "name": "Launched into Orb-it",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/eed27ff60b42102c899cbf2fe3503ed211fe92a5.jpg",
+          "at": "2025-04-08T17:31:18Z",
+          "rarity": 4.3,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_7_AccountLevelGold",
+          "name": "Feels Like the First Time",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/8de18f778ad0dd6055eccac3106681604493de73.jpg",
+          "at": "2025-03-27T19:51:00Z",
+          "rarity": 5.1,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_62_Ranked1v1LightOnlyKO10",
+          "name": "No Spam Zone",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/f24d03f3b4d36ae0a3e5745d181a7f233b9ffb3d.jpg",
+          "at": "2025-03-18T12:06:10Z",
+          "rarity": 1.4,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_45_SlideChargeSigKillsBronze",
+          "name": "Falling with Style",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/a4d6f58d29605666912e97a6cd0022d7c8e4e9ba.jpg",
+          "at": "2025-03-17T20:14:42Z",
+          "rarity": 3.5,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_58_ChakramHeroLevel10",
+          "name": "The Split Difference",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/3717dfb855b406f73c8ab6178ac4a8f82265ca70.jpg",
+          "at": "2025-03-17T18:46:58Z",
+          "rarity": 0.5,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_35_KillThrowsBronze",
+          "name": "Go Long!",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/6fad7a52e33b6b4a625fb7b71a5c4db3beb2c956.jpg",
+          "at": "2025-03-17T18:26:17Z",
+          "rarity": 6.6,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_32_5HeroesLevel10",
+          "name": "They Grow Up So Fast",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/f8d2607fc2be8505a5255b944b8da59db0063612.jpg",
+          "at": "2025-03-11T15:04:54Z",
+          "rarity": 5.2,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_50_BootsHeroLevel10",
+          "name": "Check Out My Fresh Kicks",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/acad33e459394bf4ec32db8a074b86300c39d9e6.jpg",
+          "at": "2025-03-11T15:04:54Z",
+          "rarity": 2.7,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_29_Wins2",
+          "name": "Witness Me!",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/800099f0015110e6132703da62d6a552f3b46fd4.jpg",
+          "at": "2025-03-11T13:42:25Z",
+          "rarity": 8.8,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_2_GoldEarnedSilver",
+          "name": "Deep Pockets",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/7226ec1d41594f43264f83e91a4accfca07f031e.jpg",
+          "at": "2025-03-01T18:37:38Z",
+          "rarity": 6.3,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_6_AccountLevelSilver",
+          "name": "Time Flies When You're Having Fun",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/4ed58d51ee3bd2d69405c3b397a943413551c016.jpg",
+          "at": "2025-02-21T21:13:14Z",
+          "rarity": 7.6,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_26_KillSilver",
+          "name": "Home Run King",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/2abc68f6de2db6e1ccdcfc69ba37dbf9dd54e519.jpg",
+          "at": "2025-02-15T18:13:53Z",
+          "rarity": 8.3,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_39_RedLastStockKillsBronze",
+          "name": "And the Crowd Goes Wild!",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/972c6bfc5579a0590784c4ffed066805ecec30b3.jpg",
+          "at": "2025-02-15T17:57:43Z",
+          "rarity": 5.8,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_9_SwordHeroLevel10",
+          "name": "Cutting Edge",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/390e0edd0c1daf89274df7f7e22c9f5bf2e56954.jpg",
+          "at": "2025-02-15T02:00:20Z",
+          "rarity": 8.7,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_37_GavityCancelSigKillsBronze",
+          "name": "The Surpri-saac Newton",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/4c03b1675d84457b4a5599569b38f0f8cde7f415.jpg",
+          "at": "2025-02-15T00:39:45Z",
+          "rarity": 6.6,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_1_GoldEarnedBronze",
+          "name": "Cash Money",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/373dc9f73958a286390010e9b939d1b7954e5e29.jpg",
+          "at": "2021-01-13T10:26:31Z",
+          "rarity": 9.9,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_13_KatarsHeroLevel10",
+          "name": "It Slices, It Dices",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/4e7c47d88a8158d48047f23b762e72a795af508a.jpg",
+          "at": "2020-11-13T10:30:16Z",
+          "rarity": 7.4,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_42_GreatswordHeroLevel10",
+          "name": "Big Hunk of Metal",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/21510e984dee8e83e5604364ea93d513d1fa32ed.jpg",
+          "at": "2020-11-13T10:30:16Z",
+          "rarity": 3.3,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_36_3Stock",
+          "name": "Can't Touch This",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/a6d7515fc1342101b13b2ad968b8c6ad0bb13fbe.jpg",
+          "at": "2020-11-13T08:27:24Z",
+          "rarity": 11.3,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_23_Play2v2Ranked",
+          "name": "Til KO Do Us Part",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/4e6de434f9a0c28c397a1201a8f78c108b8aab72.jpg",
+          "at": "2020-11-12T10:56:55Z",
+          "rarity": 18.2,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_11_LanceHeroLevel10",
+          "name": "Sir Lances-a-lot",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/1a01cc6e81440de0110c59b6292a0cd192825eb4.jpg",
+          "at": "2020-11-07T18:28:29Z",
+          "rarity": 7.0,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_12_SpearHeroLevel10",
+          "name": "Getting to the Point",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/f821c0eb699028549c8cabbc64a33d93c9b0ea7a.jpg",
+          "at": "2020-11-07T18:28:29Z",
+          "rarity": 10.4,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_5_AccountLevelBronze2",
+          "name": "The Big 2-0",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/7f80f59de12318625a83c83e5c45bb03dc86635f.jpg",
+          "at": "2020-10-31T16:31:16Z",
+          "rarity": 13.4,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_19_PlayMatchmakingSilver",
+          "name": "Matchmaker, Make Me a Match",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/666388d6ae1ec663503293b276b94c1a61b73a7f.jpg",
+          "at": "2020-10-15T06:59:29Z",
+          "rarity": 20.8,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_47_SixKOsInTeamGame",
+          "name": "Carry the Team",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/9bda3c5ee419f25f9f01966d8fb8c801b8dec5b9.jpg",
+          "at": "2020-10-01T11:42:31Z",
+          "rarity": 7.3,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_28_Wins1",
+          "name": "Just Getting Started",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/938a45b3e30658454579099fac857646037088a5.jpg",
+          "at": "2020-10-01T10:37:06Z",
+          "rarity": 25.3,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_22_Play2v2Unranked",
+          "name": "Our Powers Combined",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/8543cd9c1347be8655d5e62ae4823940abb851c7.jpg",
+          "at": "2020-10-01T10:25:21Z",
+          "rarity": 24.1,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_31_2HeroesLevel5",
+          "name": "Practice Makes Perfect",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/c057595324f67245f53f2c2c00d8c3b5bf78481c.jpg",
+          "at": "2020-09-27T13:51:24Z",
+          "rarity": 22.1,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_4_AccountLevelBronze",
+          "name": "Just One More Game!",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/bd87513cfc24b5a6f320ed0de9cb64f38385039c.jpg",
+          "at": "2020-09-26T15:51:32Z",
+          "rarity": 28.8,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_25_KillBronze",
+          "name": "See Ya",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/a73dda12cb4c019ea3efa177f1734e5cd85dee68.jpg",
+          "at": "2020-09-25T15:56:58Z",
+          "rarity": 32.5,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_20_PlayRanked",
+          "name": "Calm Before the Storm",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/ba6d910335cf2af3d7aeae891d8cee4cf7797125.jpg",
+          "at": "2020-09-25T13:58:38Z",
+          "rarity": 22.3,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_46_BouncyBombMultiHit",
+          "name": "BOMBHALLA!!",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/7119fc71d45a5b1b1deb15e2a9e552890f1f29e0.jpg",
+          "at": "2020-09-25T13:40:17Z",
+          "rarity": 9.3,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_18_PlayFFA",
+          "name": "Four's a Party",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/5cbd036d46398dfc1b990e3725ae4b6255936f70.jpg",
+          "at": "2020-09-22T20:11:33Z",
+          "rarity": 29.1,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_21_PlayMatchmakingBronze",
+          "name": "Welcome to Brawlhalla!",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/291550/74a940c399f4135fb22102766d350f19eeddecca.jpg",
+          "at": "2020-09-22T20:02:25Z",
+          "rarity": 62.6,
+          "points": 0,
+          "hardcore": false
+        }
+      ]
+    },
+    "steam:4115450": {
+      "total": 66,
+      "unlocked": 6,
+      "hardcore": 0,
+      "points_total": 0,
+      "points_unlocked": 0,
+      "beaten": false,
+      "mastered": false,
+      "updated": 1798139944,
+      "unlocked_ids": [
+        "ACH_004",
+        "ACH_044",
+        "ACH_049",
+        "ACH_050",
+        "ACH_055",
+        "ACH_063"
+      ],
+      "recent": [
+        {
+          "id": "ACH_044",
+          "name": "Listen to Every Flower",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4115450/b536bf67640ec40c3291589ca447b01ef18994d3.jpg",
+          "at": "2026-11-29T20:45:37Z",
+          "rarity": 67.0,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_063",
+          "name": "Fists of Fury",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4115450/fa75e85b788e7de23a9fdc4589b9b8fe31dc5b97.jpg",
+          "at": "2026-11-29T16:13:07Z",
+          "rarity": 50.2,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_055",
+          "name": "The Blade's Thirst",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4115450/f0fba994ab3118c0a45db8f60c08f7c51a3d81f2.jpg",
+          "at": "2026-11-29T16:01:45Z",
+          "rarity": 69.0,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_049",
+          "name": "Way of the Phantom",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4115450/d4c57642ddefc78ea6fe71879abe10ee0f9048f8.jpg",
+          "at": "2026-11-29T15:53:59Z",
+          "rarity": 88.0,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_050",
+          "name": "Way of the Blade",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4115450/a0417856294ddb04ddb28de0243c19a0158cfcca.jpg",
+          "at": "2026-11-29T15:53:59Z",
+          "rarity": 83.5,
+          "points": 0,
+          "hardcore": false
+        }
+      ],
+      "rarest": {
+        "id": "ACH_063",
+        "name": "Fists of Fury",
+        "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4115450/fa75e85b788e7de23a9fdc4589b9b8fe31dc5b97.jpg",
+        "at": "2026-11-29T16:13:07Z",
+        "rarity": 50.2,
+        "points": 0,
+        "hardcore": false
+      },
+      "history": [
+        {
+          "id": "ACH_044",
+          "name": "Listen to Every Flower",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4115450/b536bf67640ec40c3291589ca447b01ef18994d3.jpg",
+          "at": "2026-11-29T20:45:37Z",
+          "rarity": 67.0,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_063",
+          "name": "Fists of Fury",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4115450/fa75e85b788e7de23a9fdc4589b9b8fe31dc5b97.jpg",
+          "at": "2026-11-29T16:13:07Z",
+          "rarity": 50.2,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_055",
+          "name": "The Blade's Thirst",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4115450/f0fba994ab3118c0a45db8f60c08f7c51a3d81f2.jpg",
+          "at": "2026-11-29T16:01:45Z",
+          "rarity": 69.0,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_049",
+          "name": "Way of the Phantom",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4115450/d4c57642ddefc78ea6fe71879abe10ee0f9048f8.jpg",
+          "at": "2026-11-29T15:53:59Z",
+          "rarity": 88.0,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_050",
+          "name": "Way of the Blade",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4115450/a0417856294ddb04ddb28de0243c19a0158cfcca.jpg",
+          "at": "2026-11-29T15:53:59Z",
+          "rarity": 83.5,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "ACH_004",
+          "name": "Nowhere to Stand",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4115450/3052916bc45a7ac636151d99c7620a76cb49c749.jpg",
+          "at": "2026-11-29T15:39:30Z",
+          "rarity": 73.1,
+          "points": 0,
+          "hardcore": false
+        }
+      ]
+    },
+    "steam:553850": {
+      "total": 38,
+      "unlocked": 31,
+      "hardcore": 0,
+      "points_total": 0,
+      "points_unlocked": 0,
+      "beaten": false,
+      "mastered": false,
+      "updated": 1798139974,
+      "unlocked_ids": [
+        "1",
+        "10",
+        "11",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "27",
+        "28",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "4",
+        "6",
+        "7",
+        "9"
+      ],
+      "recent": [
+        {
+          "id": "7",
+          "name": "Doing your part",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/d8864c8012de22d93b7894db09095ae907de6c52.jpg",
+          "at": "2026-07-16T22:30:32Z",
+          "rarity": 35.0,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "10",
+          "name": "Kill it with fire!",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/c66e99ccfa40e9de9385f15e5a8b922f335aa607.jpg",
+          "at": "2026-05-02T09:05:23Z",
+          "rarity": 35.8,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "35",
+          "name": "Job's done!",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/98029642dc818a308eb47bcf0e4d149fdb30945d.jpg",
+          "at": "2026-04-14T22:05:56Z",
+          "rarity": 80.2,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "14",
+          "name": "Fully operational",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/c7b33b5046c0eb6a3fa638e0f02c206105caf5f7.jpg",
+          "at": "2026-04-14T17:35:31Z",
+          "rarity": 25.7,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "1",
+          "name": "Hell Dive",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/957152b66814084cc4ec3d3f60a70ae2ea174dab.jpg",
+          "at": "2026-04-12T18:25:22Z",
+          "rarity": 33.5,
+          "points": 0,
+          "hardcore": false
+        }
+      ],
+      "rarest": {
+        "id": "2",
+        "name": "Hold my primary, I'm going in!",
+        "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/dc628afed470fa613abd3c1d58936e83f01977af.jpg",
+        "at": "2026-04-10T21:29:56Z",
+        "rarity": 11.1,
+        "points": 0,
+        "hardcore": false
+      },
+      "history": [
+        {
+          "id": "7",
+          "name": "Doing your part",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/d8864c8012de22d93b7894db09095ae907de6c52.jpg",
+          "at": "2026-07-16T22:30:32Z",
+          "rarity": 35.0,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "10",
+          "name": "Kill it with fire!",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/c66e99ccfa40e9de9385f15e5a8b922f335aa607.jpg",
+          "at": "2026-05-02T09:05:23Z",
+          "rarity": 35.8,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "35",
+          "name": "Job's done!",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/98029642dc818a308eb47bcf0e4d149fdb30945d.jpg",
+          "at": "2026-04-14T22:05:56Z",
+          "rarity": 80.2,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "14",
+          "name": "Fully operational",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/c7b33b5046c0eb6a3fa638e0f02c206105caf5f7.jpg",
+          "at": "2026-04-14T17:35:31Z",
+          "rarity": 25.7,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "1",
+          "name": "Hell Dive",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/957152b66814084cc4ec3d3f60a70ae2ea174dab.jpg",
+          "at": "2026-04-12T18:25:22Z",
+          "rarity": 33.5,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "9",
+          "name": "For the greater good!",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/0d7d18d4ae6bb690e0a02974017017f90d93ed3c.jpg",
+          "at": "2026-04-11T02:12:24Z",
+          "rarity": 56.6,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "25",
+          "name": "Patriot",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/aecd896f5eb87f8f640da8a0fe3fea482e583c36.jpg",
+          "at": "2026-04-11T02:12:24Z",
+          "rarity": 54.5,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "15",
+          "name": "Ship it!",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/76af24a338d8808c90b73bd2a085880e06c49461.jpg",
+          "at": "2026-04-10T23:00:13Z",
+          "rarity": 32.3,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "16",
+          "name": "Nothing is bigger than Freedom",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/c0057b140fb9a4bf3a745747613026f825f9fff2.jpg",
+          "at": "2026-04-10T22:22:54Z",
+          "rarity": 75.2,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "21",
+          "name": "Hot Potato!",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/c057febe46bd7e08cc8c3e5d6e179b0f98892b5a.jpg",
+          "at": "2026-04-10T21:54:06Z",
+          "rarity": 44.2,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "2",
+          "name": "Hold my primary, I'm going in!",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/dc628afed470fa613abd3c1d58936e83f01977af.jpg",
+          "at": "2026-04-10T21:29:56Z",
+          "rarity": 11.1,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "6",
+          "name": "Samples are a diver's best friend",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/af906e4e0222f9d263ca0635657ded5344587902.jpg",
+          "at": "2026-04-06T21:26:50Z",
+          "rarity": 55.3,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "36",
+          "name": "Science is done by quantity",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/1809d535f9c747f47a93d25d3905909b30efb6d3.jpg",
+          "at": "2026-04-06T21:26:49Z",
+          "rarity": 43.1,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "27",
+          "name": "Eat This!",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/180046ffa908f9e2d94b8753b843ffb5bd07a92a.jpg",
+          "at": "2026-03-31T19:25:07Z",
+          "rarity": 56.9,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "34",
+          "name": "Stalking is illegal",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/d9bc497a2e63c89118cc774329a37b3e0bd6cac1.jpg",
+          "at": "2026-03-31T19:09:23Z",
+          "rarity": 71.8,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "13",
+          "name": "The power of Democracy",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/7eeadcd4687a8f0c2ed45091954961b0a2ba5d4f.jpg",
+          "at": "2026-03-30T17:35:38Z",
+          "rarity": 66.5,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "22",
+          "name": "Bot Scrapper",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/726d0221c45950f7caa9ddf12aa6edbf82494ef8.jpg",
+          "at": "2026-03-30T17:08:06Z",
+          "rarity": 86.1,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "4",
+          "name": "Extractamundo!",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/ba57b6fe7d9868be18620432a6fe5ba97d0a75b7.jpg",
+          "at": "2026-03-28T11:55:36Z",
+          "rarity": 71.7,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "18",
+          "name": "They don't call it Tacticool for nothin'",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/47859c34abda98b3192e432a91415286e2d4c94e.jpg",
+          "at": "2026-03-28T11:42:55Z",
+          "rarity": 72.0,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "28",
+          "name": "Democracy ain't done with you yet",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/383f2b797dffe63e35ff4688a93d6feb1e45ea0d.jpg",
+          "at": "2026-03-26T16:56:16Z",
+          "rarity": 69.0,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "11",
+          "name": "Get some!",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/e4b77ffaba4944288b5fbf1b0403ed271075909d.jpg",
+          "at": "2026-03-24T23:31:25Z",
+          "rarity": 53.6,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "20",
+          "name": "Cool guys don't loo- AAAAH!",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/93a401997b732ffec5cced8ae00143636a1fb4f4.jpg",
+          "at": "2026-03-24T23:25:50Z",
+          "rarity": 82.1,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "23",
+          "name": "Bug Stomper",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/0ecd4380e6894b7b738cfca5457b459c25030a65.jpg",
+          "at": "2026-03-24T22:43:38Z",
+          "rarity": 92.5,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "37",
+          "name": "They mostly come at night...",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/3f85a84da4a166c91ee2ff75f79db6bea69fd286.jpg",
+          "at": "2026-03-24T22:43:38Z",
+          "rarity": 91.8,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "33",
+          "name": "The long arm of Justice",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/ee485b2691c324a86a6c66cf669ea88e187af778.jpg",
+          "at": "2026-03-24T22:39:40Z",
+          "rarity": 81.1,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "17",
+          "name": "The taller they are...",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/0e8e179496f071323789167ae58805111b393a69.jpg",
+          "at": "2026-03-24T22:29:07Z",
+          "rarity": 64.2,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "31",
+          "name": "In the nick of time",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/0305cc1be45c03b05cde447ad4f6b614c4322b76.jpg",
+          "at": "2026-03-24T21:53:59Z",
+          "rarity": 74.1,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "24",
+          "name": "Extractinating the Countryside",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/27a621d801b0618e152a422839d5cbd938c3545d.jpg",
+          "at": "2026-03-24T21:53:58Z",
+          "rarity": 76.3,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "38",
+          "name": "Spread Managed Democracy",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/b4a6ce6641fde815104bc18446f95a7512c55f95.jpg",
+          "at": "2026-03-24T20:58:22Z",
+          "rarity": 82.7,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "30",
+          "name": "Strapping young lad",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/0b22e7a72cfe7651f1ecb344ae638d2bb51da6ba.jpg",
+          "at": "2026-03-24T20:40:33Z",
+          "rarity": 83.1,
+          "points": 0,
+          "hardcore": false
+        },
+        {
+          "id": "32",
+          "name": "The Real Deal",
+          "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/553850/1c337445a81756ab4694647bf2edd2d087ab1f3e.jpg",
+          "at": "2026-03-24T20:36:06Z",
+          "rarity": 95.4,
+          "points": 0,
+          "hardcore": false
+        }
+      ]
+    }
+  }
+}

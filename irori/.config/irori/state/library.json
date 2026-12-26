@@ -1,0 +1,124 @@
+{
+  "favourites": [],
+  "hidden": [],
+  "recent": [
+    "steam:4115450"
+  ],
+  "categories": {},
+  "playtime": {
+    "sideload:a3x6eTMdyD1a3QrnWB72qg": {
+      "total_minutes": 84,
+      "extra_seconds": 2,
+      "last_played": "2026-12-25T10:58:27.85562335Z",
+      "first_played": "2026-12-25T09:16:15.907029319Z"
+    },
+    "sideload:akUsX3BMYGorPdS6hFycCp": {
+      "total_minutes": 36,
+      "extra_seconds": 28,
+      "last_played": "2026-12-25T13:27:47.261171238Z",
+      "first_played": "2026-12-25T13:01:26.971743575Z"
+    },
+    "steam:1030300": {
+      "total_minutes": 3548,
+      "extra_seconds": 0,
+      "last_played": "2026-12-25T05:32:19Z",
+      "first_played": "2026-12-24T14:03:43Z"
+    },
+    "steam:1422450": {
+      "total_minutes": 746,
+      "extra_seconds": 0,
+      "last_played": "2026-12-24T07:03:38Z",
+      "first_played": "2026-12-24T07:03:38Z"
+    },
+    "steam:291550": {
+      "total_minutes": 10556,
+      "extra_seconds": 0,
+      "last_played": "2026-11-28T20:57:08Z",
+      "first_played": "2026-11-28T20:57:08Z"
+    },
+    "steam:4115450": {
+      "total_minutes": 1335,
+      "extra_seconds": 0,
+      "last_played": "2026-12-25T12:42:28Z",
+      "first_played": "2026-12-22T10:54:43Z"
+    },
+    "steam:440": {
+      "total_minutes": 1379,
+      "extra_seconds": 0,
+      "last_played": "2026-09-02T02:59:50Z",
+      "first_played": "2026-09-02T02:59:50Z"
+    },
+    "steam:553850": {
+      "total_minutes": 5871,
+      "extra_seconds": 0,
+      "last_played": "2026-12-24T06:29:49Z",
+      "first_played": "2026-12-24T06:29:49Z"
+    }
+  },
+  "overrides": {
+    "sideload:a3x6eTMdyD1a3QrnWB72qg": {
+      "title": null,
+      "art_cover": null,
+      "art_square": "https://cdn2.steamgriddb.com/grid/427ca8032d92dff5b1c017c00ac38601.png",
+      "art_wide": "https://cdn2.steamgriddb.com/grid/52c4d0f352c1e37e35e198b29ee0565a.png",
+      "art_background": null,
+      "art_logo": "https://cdn2.steamgriddb.com/logo/87dda7c05df2a2973a727719a46b246a.png"
+    },
+    "sideload:akUsX3BMYGorPdS6hFycCp": {
+      "title": null,
+      "art_cover": null,
+      "art_square": "https://cdn2.steamgriddb.com/grid/427ca8032d92dff5b1c017c00ac38601.png",
+      "art_wide": "https://cdn2.steamgriddb.com/grid/52c4d0f352c1e37e35e198b29ee0565a.png",
+      "art_background": null,
+      "art_logo": "https://cdn2.steamgriddb.com/logo/87dda7c05df2a2973a727719a46b246a.png"
+    }
+  },
+  "first_seen": {
+    "sideload:a3x6eTMdyD1a3QrnWB72qg": "2026-12-25T09:16:08.702706696Z",
+    "sideload:akUsX3BMYGorPdS6hFycCp": "2026-12-25T13:01:17.790633816Z",
+    "steam:1030300": "2026-12-24T19:10:22.276014338Z",
+    "steam:1422450": "2026-12-24T19:10:22.276014338Z",
+    "steam:291550": "2026-12-24T19:10:22.276014338Z",
+    "steam:4115450": "2026-12-24T19:10:22.276014338Z",
+    "steam:440": "2026-12-24T19:10:22.276014338Z",
+    "steam:553850": "2026-12-24T19:10:22.276014338Z"
+  },
+  "store_hidden_imported": [],
+  "play_status": {
+    "sideload:a3x6eTMdyD1a3QrnWB72qg": {
+      "status": "playing",
+      "since": "2026-12-25T09:16:15.907175442Z"
+    },
+    "sideload:akUsX3BMYGorPdS6hFycCp": {
+      "status": "playing",
+      "since": "2026-12-25T13:01:26.971866506Z"
+    },
+    "steam:4115450": {
+      "status": "playing",
+      "since": "2026-12-24T19:16:05.316504385Z"
+    }
+  },
+  "status_history": {
+    "sideload:a3x6eTMdyD1a3QrnWB72qg": [
+      {
+        "at": "2026-12-25T09:16:15.907175442Z",
+        "status": "playing"
+      }
+    ],
+    "sideload:akUsX3BMYGorPdS6hFycCp": [
+      {
+        "at": "2026-12-25T13:01:26.971866506Z",
+        "status": "playing"
+      }
+    ],
+    "steam:4115450": [
+      {
+        "at": "2026-12-24T19:16:05.316504385Z",
+        "status": "playing"
+      }
+    ]
+  },
+  "backlog_goals": {},
+  "ratings": {},
+  "journal_notes": {}
+}
